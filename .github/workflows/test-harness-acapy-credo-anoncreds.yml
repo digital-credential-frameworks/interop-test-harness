@@ -29,7 +29,7 @@ jobs:
       START_TIMEOUT: 120
     steps:
       - name: checkout-test-harness
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: test-harness
       - name: run-von-network
