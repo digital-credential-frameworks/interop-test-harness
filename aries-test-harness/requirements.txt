@@ -1,2 +1,2 @@
 behave==1.2.6
-allure-behave==2.13.3
+allure-behave==2.16.2
